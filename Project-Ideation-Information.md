@@ -23,7 +23,7 @@ _Individuals_
 
 _**MAIN FEATURES**_
 
-1. **Image Scanning **
+1. ****Image Scanning ****
     * Allows for physical receipts from transactions to be converted and save digitally 
       within the app.
 2. **Receipt/ Voucher Manager and Compiler** 
@@ -59,10 +59,15 @@ To develop a receipt scanning app that empowers individuals to make informed fin
 _**TIMELINE**_
 
 **2025**
+
 Reach out to companies to offer services
+
 **2030**
+
 Launch of official website
+
 **2035**
+
 Expansion of consultation services
 
 _**GOAL**_
