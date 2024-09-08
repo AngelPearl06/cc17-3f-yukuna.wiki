@@ -23,7 +23,7 @@ _Individuals_
 
 _**MAIN FEATURES**_
 
-1. ****Image Scanning ****
+1. **Image Scanning**
     * Allows for physical receipts from transactions to be converted and save digitally 
       within the app.
 2. **Receipt/ Voucher Manager and Compiler** 
@@ -74,3 +74,9 @@ _**GOAL**_
 
 We aim to push boundaries, drive transformative changes, and improve lives using technology creatively to make a positive impact on the world.
 
+_**Conatact Us**_
+
+  > BAGUIO CITY 
+  > 09372872528
+  > www.receivoo.com
+  > receivoo@gmail.com
