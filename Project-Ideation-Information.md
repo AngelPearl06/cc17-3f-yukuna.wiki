@@ -77,6 +77,9 @@ We aim to push boundaries, drive transformative changes, and improve lives using
 _**Conatact Us**_
 
   > BAGUIO CITY 
+
   > 09372872528
+
   > www.receivoo.com
+
   > receivoo@gmail.com
