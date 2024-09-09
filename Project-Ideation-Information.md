@@ -11,16 +11,52 @@ _**PROBLEM**_
 
 Many individuals struggle to manage their finances effectively, leading to a cycle of debt, stress, and missed opportunities. These challenges can have a significant impact on their overall well-being and limit their ability to contribute to economic growth. 
 
-**_SDG 8 : Promote sustained, inclusive and sustainable economic growth, full and productive employment and decent work for all_**
-**_ Targets: 8.1, 8.4, 8.7, 8.10_**
+_**SDG 8 : Promote sustained, inclusive and sustainable economic growth, full and productive employment and decent work for all**_
+Targets: 8.1, 8.4, 8.7, 8.10
 
-As the primary focus for this app, aiming to contribute to economic growth by empowering individuals to make informed financial decisions.
+_**Why SDG 8?**_
+**Receivoo** promotes responsible financial management, which contributes to personal economic stability and growth. By helping individuals track expenses, set budget  thresholds, and manage resources efficiently, the app encourages sustainable consumption patterns that support economic resilience
+
 
 _**TARGET USER**_
 
 _Individuals_ 
+Families, young adults, budget-conscious consumers, or anyone seeking to manage their finances can benefit from the application by having improved financial management, sustainable consumption, and economic empowerment.
 
-* Directly benefit from improved financial management, sustainable consumption, and overall economic empowerment.
+_**SMART GOAL**_
+
+**Specific**
+
+To help individuals manage their personal finances effectively. It aims to solve the problem of unorganized financial tracking, lack of visibility into spending habits and missed opportunities for savings through expiring vouchers and promotions.
+
+**Measurable**
+
+By monitoring user engagement, changes in financial behavior, and the use of receipt and voucher management features within the app, we can track the project’s progress and determine whether the app has successfully addressed the problem.
+
+**Achievable**
+
+Financial management apps are widely used, showing that there is a demand. The app also leverages existing technologies (i.e. Optical Character Recognition) which are proven and reliable 
+
+**Relevant**
+
+* It addresses a common pain point for individuals who struggle with managing finances, keeping track of receipts, and making the most of promotions and vouchers.
+
+* The app supports broader individual and societal goals.
+
+* It aligns with the SDGs by promoting economic growth at the individual level, making it relevant to current global priorities
+
+**Time-bound**
+
+_**Time-Bound**_
+
+_The project application is expected to be done within 3 months given the timeframe:_
+* Sprint 1 (Weeks 1-2): Planning and Initial Setup
+* Sprint 2 (Weeks 3-4): Core Feature Development - Receipt Scanning and Categorization
+* Sprint 3 (Weeks 5-6): Budget Planner and Alerts
+* Sprint 4 (Weeks 7-8): Voucher and Promo Management
+* Sprint 5 (Weeks 9-10): User Interface (UI) Enhancements and Usability Testing
+* Sprint 6 (Weeks 11-12): Final Testing, Bug Fixing, and Launch Preparation
+* Sprint 7 (Launch and Post-Launch Week 13)
 
 _**MAIN FEATURES**_
 
@@ -34,53 +70,3 @@ _**MAIN FEATURES**_
     * Allows users to set personal budget thresholds on a quarterly monthly, or weekly 
       basis and provides notification when the given threshold is about to be reached or 
       has been surpassed.
-
-_**SMART GOAL**_
-
-**Specific**
-
-To develop a receipt scanning app that empowers individuals to make informed financial decisions and contribute to economic growth.
-
-**Measurable**
-
-* Scan receipts regularly.
-* Improve their financial literacy.
-* Achieve their financial goals.
-
-**Achievable**
-
-The app can be developed using existing technologies and data sources.
-
-**Relevant**
-
-To develop a receipt scanning app that empowers individuals to make informed financial decisions and contribute to economic growth.
-
-**Time-bound**
-
-_**TIMELINE**_
-
-**2025**
-
-Reach out to companies to offer services
-
-**2030**
-
-Launch of official website
-
-**2035**
-
-Expansion of consultation services
-
-_**GOAL**_
-
-We aim to push boundaries, drive transformative changes, and improve lives using technology creatively to make a positive impact on the world.
-
-_**Conatact Us**_
-
-  > BAGUIO CITY 
-
-  > 09372872528
-
-  > www.receivoo.com
-
-  > receivoo@gmail.com
