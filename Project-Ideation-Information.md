@@ -11,7 +11,8 @@ _**PROBLEM**_
 
 Many individuals struggle to manage their finances effectively, leading to a cycle of debt, stress, and missed opportunities. These challenges can have a significant impact on their overall well-being and limit their ability to contribute to economic growth. 
 
-**_SDG 8_**
+**_SDG 8 : Promote sustained, inclusive and sustainable economic growth, full and productive employment and decent work for all_**
+**_ Targets: 8.1, 8.4, 8.7, 8.10_**
 
 As the primary focus for this app, aiming to contribute to economic growth by empowering individuals to make informed financial decisions.
 
