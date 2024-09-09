@@ -1,20 +1,15 @@
-_**TABLE OF CONTENTS**_
-
-* PROBLEM
-* SDG
-* TARGET USER
-* FEATURES
-* SMART GOALS
-* Contact Us
-
 _**PROBLEM**_
 
 Many individuals struggle to manage their finances effectively, leading to a cycle of debt, stress, and missed opportunities. These challenges can have a significant impact on their overall well-being and limit their ability to contribute to economic growth. 
 
+
 _**SDG 8 : Promote sustained, inclusive and sustainable economic growth, full and productive employment and decent work for all**_
+
 Targets: 8.1, 8.4, 8.7, 8.10
 
-_**Why SDG 8?**_
+
+_**WHY SDG 8?**_
+
 **Receivoo** promotes responsible financial management, which contributes to personal economic stability and growth. By helping individuals track expenses, set budget  thresholds, and manage resources efficiently, the app encourages sustainable consumption patterns that support economic resilience
 
 
@@ -22,6 +17,7 @@ _**TARGET USER**_
 
 _Individuals_ 
 Families, young adults, budget-conscious consumers, or anyone seeking to manage their finances can benefit from the application by having improved financial management, sustainable consumption, and economic empowerment.
+
 
 _**SMART GOAL**_
 
@@ -47,8 +43,6 @@ Financial management apps are widely used, showing that there is a demand. The a
 
 **Time-bound**
 
-_**Time-Bound**_
-
 _The project application is expected to be done within 3 months given the timeframe:_
 * Sprint 1 (Weeks 1-2): Planning and Initial Setup
 * Sprint 2 (Weeks 3-4): Core Feature Development - Receipt Scanning and Categorization
@@ -58,7 +52,8 @@ _The project application is expected to be done within 3 months given the timefr
 * Sprint 6 (Weeks 11-12): Final Testing, Bug Fixing, and Launch Preparation
 * Sprint 7 (Launch and Post-Launch Week 13)
 
-_**MAIN FEATURES**_
+
+_**FEATURES**_
 
 1. **Image Scanning**
     * Allows for physical receipts from transactions to be converted and save digitally 
